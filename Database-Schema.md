@@ -65,14 +65,14 @@ _MESSAGES_
 | created at          | datetime   | not null                       |
 | updated at          | datetime   | not null                       |
 
+***
 
 _FOLLOWING_
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
-| author id           | integer    | not null, indexed, foreign key |
-| recipient id        | integer    | not null, indexed, foreign key |
-| body                | text       | not null                       |                   
+| follower id         | integer    | not null, indexed, foreign key |
+| followee id         | integer    | not null, indexed, foreign key |                  
 | created at          | datetime   | not null                       |
 | updated at          | datetime   | not null                       |
 
