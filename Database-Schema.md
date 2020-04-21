@@ -1,7 +1,7 @@
 _users_
 | Column Name         | Data Type  | Details                   |
 | ------------------  |:----------:| -------------------       |
-| id                  | integer    | not null, primary         |
+| id                  | integer    | not null, primary key     |
 | display name        | string     | not null, indexed, unique |
 | email               | string     | not null, indexed, unique |
 | full name           | string     | not null                  |
@@ -17,15 +17,50 @@ _users_
 
 
 _tracks_
-| Column Name         | Data Type  | Details                   |
-| ------------------  |:----------:| -------------------       |
-| id                  | integer    | not null, primary         |
-| title               | string     | not null, indexed, unique |
-| artist_id           | integer    | not null, indexed, unique |
-| album art url       | string     | allow null                |
-| tags                | string     | allow null, indexed       |
-| description         | text       | allow null                |
-| track url           | string     | not null, unique          |
-| created at          | datetime   | not null                  |
-| updated at          | datetime   | not null                  |
+| Column Name         | Data Type  | Details                        |
+| ------------------  |:----------:| -------------------            |
+| id                  | integer    | not null, primary key          |
+| title               | string     | not null, indexed              |
+| artist_id           | integer    | not null, indexed, foreign key |
+| album art url       | string     | allow null                     |
+| tags                | string     | allow null, indexed            |
+| genre               | string     | not null                       |
+| description         | text       | allow null                     |
+| track url           | string     | not null, unique               |
+| created at          | datetime   | not null                       |
+| updated at          | datetime   | not null                       |
 
+***
+
+_Comments_
+| Column Name         | Data Type  | Details                        |
+| ------------------  |:----------:| -------------------            |
+| id                  | integer    | not null, primary key          |
+| author id           | integer    | not null, indexed, foreign key |
+| track id            | integer    | not null, indexed, foreign key |
+| body                | text       | not null                       |
+| created at          | datetime   | not null                       |
+| updated at          | datetime   | not null                       |
+
+***
+
+_Likes_
+| Column Name         | Data Type  | Details                        |
+| ------------------  |:----------:| -------------------            |
+| id                  | integer    | not null, primary key          |
+| user id             | integer    | not null, indexed, foreign key |
+| track id            | integer    | not null, indexed, foreign key |                   
+| created at          | datetime   | not null                       |
+| updated at          | datetime   | not null                       |
+
+***
+
+_Messages_
+| Column Name         | Data Type  | Details                        |
+| ------------------  |:----------:| -------------------            |
+| id                  | integer    | not null, primary key          |
+| author id           | integer    | not null, indexed, foreign key |
+| recipient id        | integer    | not null, indexed, foreign key |
+| body                | text       | not null                       |                   
+| created at          | datetime   | not null                       |
+| updated at          | datetime   | not null                       |
