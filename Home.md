@@ -2,6 +2,6 @@
 
 
 # DARKCLOUD Design Documents
-### Welcome to the DARKCLOUD wiki!
+
 
 * [Database Schema](https://github.com/Dapper-Dan/DARKCLOUD/wiki/Database-Schema)
