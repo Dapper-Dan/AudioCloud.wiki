@@ -16,7 +16,7 @@
 
 
 
-```tracks
+`tracks`
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -32,7 +32,7 @@
 
 ***
 
-```comments
+`comments`
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -44,7 +44,7 @@
 
 ***
 
-```likes
+`likes`
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -55,7 +55,7 @@
 
 ***
 
-```messages
+`messages`
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -67,7 +67,7 @@
 
 ***
 
-```following
+`following`
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
