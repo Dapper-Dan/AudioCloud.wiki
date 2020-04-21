@@ -1,4 +1,4 @@
-![image](https://github.com/Dapper-Dan/DARKCLOUD/blob/master/Images/DarkCloudLogo.jpg?raw=true)
+![image](https://github.com/Dapper-Dan/DARKCLOUD/blob/master/Images/DarkCloudLogo_WhiteOut.jpg?raw=true)
 
 ### Welcome to the DARKCLOUD wiki!
 
