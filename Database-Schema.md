@@ -1,4 +1,4 @@
-_users_
+_USERS_
 | Column Name         | Data Type  | Details                   |
 | ------------------  |:----------:| -------------------       |
 | id                  | integer    | not null, primary key     |
@@ -16,7 +16,7 @@ _users_
 
 
 
-_tracks_
+_TRACKS_
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -32,7 +32,7 @@ _tracks_
 
 ***
 
-_Comments_
+_COMMENTS_
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -44,7 +44,7 @@ _Comments_
 
 ***
 
-_Likes_
+_LIKES_
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
@@ -55,7 +55,7 @@ _Likes_
 
 ***
 
-_Messages_
+_MESSAGES_
 | Column Name         | Data Type  | Details                        |
 | ------------------  |:----------:| -------------------            |
 | id                  | integer    | not null, primary key          |
