@@ -1,1 +1,1 @@
-### ## # ## # Welcome to the DARKCLOUD wiki!
+Welcome to the DARKCLOUD wiki!
