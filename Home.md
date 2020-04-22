@@ -1,4 +1,4 @@
-![image](https://github.com/Dapper-Dan/DARKCLOUD/blob/master/Images/DarkCloudLogo_WhiteOut.jpg?raw=true)
+![image](https://github.com/Dapper-Dan/DarkCloud/blob/master/Images/DarkCloudLogoGreen.jpg?raw=true)
 
 
 # DarkCloud Design Documents
