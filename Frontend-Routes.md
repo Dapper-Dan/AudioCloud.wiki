@@ -7,7 +7,7 @@ Our components are organized as follows:
 
 ***
 
-The following routes, defined in `App`, will render components from`NavBar`:
+The following routes, defined in `App`, will render components in `NavBar`:
 
 * `/`
   * `Splash`
