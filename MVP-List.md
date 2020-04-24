@@ -1,1 +1,1 @@
-# MVP List
+AudioCloud, a SoundCloud clone, allows artists to upload and publicly share their songs, and introduces users to a large library of music to explore. 
