@@ -1,7 +1,7 @@
 ![image](https://github.com/Dapper-Dan/AudioCloud/blob/master/Images/greenlongGrade.png)
 
 
-# DarkCloud Design Documents
+# AudioCloud Design Documents
 
 [AudioCloud Live]() (doesnt do anything yet but you can click it if you want)
 
