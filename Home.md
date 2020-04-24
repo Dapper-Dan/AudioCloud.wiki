@@ -11,3 +11,5 @@
 * [Frontend Routes](https://github.com/Dapper-Dan/AudioCloud/wiki/Frontend-Routes)
 
 * [Backend Routes](https://github.com/Dapper-Dan/AudioCloud/wiki/Backend-Routes)
+
+* [MVP List](https://github.com/Dapper-Dan/AudioCloud/wiki/MVP-List)
