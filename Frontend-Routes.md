@@ -7,21 +7,10 @@ Our components are organized as follows:
 
 ***
 
-The following routes, defined in `App`, will render components in `NavBar`:
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`:
 
 * `/`
   * `Splash`
-
-* `/login`
-  * `SessionForm`
-
-* `/signup`
-  * `SessionForm`
-
-
-
-
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`:
 
 * `/feed`
 
