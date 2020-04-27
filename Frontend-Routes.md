@@ -29,6 +29,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `users/:userId/likes`
   * `LikesIndex`
 
+* `users/:userId/following`
+  * `FolloweeIndex`
+
+* `tracks/:trackId`
+  * `TrackShow`
+
+* `tracks/upload
+  * `TrackForm`
+
+* `tracks/:trackId/edit`
+  * `TrackForm`
+
+
 
 
 
