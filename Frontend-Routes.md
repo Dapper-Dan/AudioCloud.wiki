@@ -35,7 +35,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `tracks/:trackId`
   * `TrackShow`
 
-* `tracks/upload
+* `tracks/upload`
   * `TrackForm`
 
 * `tracks/:trackId/edit`
