@@ -55,17 +55,6 @@
 
 ***
 
-`messages`
-| Column Name         | Data Type  | Details                        |
-| ------------------  |:----------:| -------------------            |
-| `id`                  | integer    | not null, primary key          |
-| `author_id`          | integer    | not null, indexed, foreign key |
-| `recipient_id`        | integer    | not null, indexed, foreign key |
-| `body`                | text       | not null                       |                   
-| `created_at`          | datetime   | not null                       |
-| `updated_at`          | datetime   | not null                       |
-
-***
 
 `following`
 | Column Name         | Data Type  | Details                        |
