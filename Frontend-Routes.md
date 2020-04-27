@@ -18,17 +18,6 @@ The following routes, defined in `App`, will render components in `NavBar`:
 * `/signup`
   * `SessionForm`
 
-* `/messages`
-  * `MessageIndex`
-
-* `/messages/:messageId`
-  * `MessageShow`
-
-* `/messages/new`
-  * `MessageForm`
-
-* `/messages/:messageId/edit`
-  * `MessageForm`
 
 
 
