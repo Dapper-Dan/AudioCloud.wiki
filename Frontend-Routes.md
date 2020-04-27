@@ -20,3 +20,15 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
   * `SessionForm`
 
+* `users/:userId`
+  * `RecentSongIndex`
+
+* `users/:userId`
+  * `RecentTrackIndex`
+
+* `users/:userId/likes`
+  * `LikesIndex`
+
+
+
+
