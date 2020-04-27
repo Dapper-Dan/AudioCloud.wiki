@@ -24,13 +24,6 @@
 * `DELETE /api/comments/:id` - removes a specified comment
 
 
-### **`messages`**
-* `GET /api/messages` - returns messages
-* `GET /api/messages/:id` - returns a specified message
-* `POST /api/messages` - creates a message
-* `PATCH /api/messages/:id` - edit a specified message
-* `DELETE /api/messages/:id` - removes a specified message
-
 ### **`likes`**
 * `POST /api/tracks/:track_id/likes` - likes a specified track
 * `DELETE /api/tracks/:track_id/likes` - unlikes a specified track
