@@ -25,6 +25,12 @@
         fullName: 'John Doe',
         profileImageUrl: 'photobucket.com/photos/trollsmiling.gif',
         uploadedSongIds: [23]
+      },
+      4: {
+          id: 4,
+          displayName: 'Deadmau5',
+          email: 'TheRealDeadmau5@gmail.com',
+          fullName: 'Joel Zimmerman'
       }  
     },
     tracks: {
@@ -66,6 +72,53 @@
         trackUrl: 'darkcloud.com/anon02102020/deadmouse5-cheese',
         artistId: 3
       }
+    },
+    comments: {
+      1: {
+          id: 1,
+          authorId: 3,
+          trackId: 11,
+          body: "This song slaps!"
+      },
+      2: {
+          id: 2,
+          authorId: 4,
+          trackId: 23,
+          body: "Hmm... this song seems familiar"
+      }
+    },
+    likes: {
+      11: {
+          id: 11,
+          userId: 2,
+          trackId: 7
+      },
+      6: {
+          id: 6,
+          userId: 3,
+          trackId: 11
+      }
+    },
+    following: {
+      1: {
+          id: 1,
+          followerId: 2,
+          followeeId: 3
+      },
+      2: {
+          id: 2,
+          followerId: 1,
+          followeeId: 3
+      }
     }
-  }
+  },
+  ui: {
+      loading: true/ false
+  },
+  errors: {
+      login: ["Incorrect username/password combination"],
+      trackForm: ["Title cant be blank", "Track URL cant be blank ],
+      commentForm: ["Body cant be blank"]
+  },
+  session: { currentUserId: 1 }
 }
