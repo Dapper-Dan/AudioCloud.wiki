@@ -1,4 +1,4 @@
-![image](https://github.com/Dapper-Dan/AudioCloud/blob/master/Images/greenlongGrade.png)
+![image](https://github.com/Dapper-Dan/AudioCloud/blob/master/app/assets/images/greenlongGrade.png?raw=true)
 
 
 # AudioCloud Design Documents
