@@ -1,6 +1,6 @@
 AudioCloud, a SoundCloud clone, allows artists to upload and publicly share their songs, and introduces users to a large library of music to explore. 
 
-### **1. Hosting on Heroku** (0 Days)
+### **1. Hosting on Heroku** (0.5 Days)
 
 ### **2. New account creation, login, and guest/demo login** (2 Days)
 * Users can create and login with an account
