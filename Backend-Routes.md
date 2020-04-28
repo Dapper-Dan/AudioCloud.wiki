@@ -3,6 +3,7 @@
 ## API Endpoints
 ### **`users`**
 * `GET /api/users` - returns users
+* `Get /api/users/:id` - returns specific user
 * `POST /api/users` - sign up
 
 ### **`session`**
@@ -17,8 +18,6 @@
 * `DELETE /api/tracks/:id` - removes a specified track
 
 ### **`comments`**
-* `GET /api/comments` - returns comments
-* `GET /api/comments/:id` - returns a specified comment
 * `POST /api/comments` - creates a comment
 * `PATCH /api/comments/:id` - edit a specified comment
 * `DELETE /api/comments/:id` - removes a specified comment
