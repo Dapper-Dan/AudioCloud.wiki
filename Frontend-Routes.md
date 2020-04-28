@@ -13,15 +13,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `Splash`
 
 * `/feed`
+  * `TrackIndex`
 
 * `/login`
   * `SessionForm`
 
 * `/signup`
   * `SessionForm`
-
-* `users/:userId`
-  * `RecentSongIndex`
 
 * `users/:userId`
   * `RecentTrackIndex`
@@ -34,12 +32,17 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `tracks/:trackId`
   * `TrackShow`
+    * `Comments`
 
 * `tracks/upload`
   * `TrackForm`
 
+
 * `tracks/:trackId/edit`
   * `TrackForm`
+
+* `tracks/:trackId/comment`
+  * `CommentForm`
 
 
 
