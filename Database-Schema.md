@@ -40,6 +40,9 @@
 | `created_at`          | datetime   | not null                       |
 | `updated_at`          | datetime   | not null                       |
 
+* `author_id` references `users` 
+
+
 ***
 
 ## **`likes`**
