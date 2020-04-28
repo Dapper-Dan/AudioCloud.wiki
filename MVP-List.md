@@ -26,7 +26,7 @@ AudioCloud, a SoundCloud clone, allows artists to upload and publicly share thei
 * Users have a public profile containing tracks they have uploaded and liked, and artists they are following or liked
 * Users have a private dashboard 
 
-### **7. A production README**
+### **7. A production README** (0.5 Days)
 ### **BONUS: Wave Forms**
 ### **BONUS: Playlists**
 ### **BONUS: Likes**
