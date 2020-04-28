@@ -10,6 +10,7 @@
 | `created_at`          | datetime   | not null                  |
 | `updated_at`          | datetime   | not null                  |
 
+* index on `email`, `unique: true`
 
 ***
 
@@ -41,6 +42,7 @@
 | `updated_at`          | datetime   | not null                       |
 
 * `author_id` references `users` 
+
 
 
 ***
