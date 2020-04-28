@@ -2,6 +2,7 @@
 
 
 # AudioCloud Design Documents
+Welcome to the BeatCloud wiki!
 
 [AudioCloud Live]() (doesnt do anything yet but you can click it if you want)
 
