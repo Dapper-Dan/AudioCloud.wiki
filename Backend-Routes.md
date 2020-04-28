@@ -3,7 +3,7 @@
 ## API Endpoints
 ### **`users`**
 * `GET /api/users` - returns users
-* `Get /api/users/:id` - returns specific user
+* `GET /api/users/:id` - returns specific user
 * `POST /api/users` - sign up
 
 ### **`session`**
