@@ -1,10 +1,10 @@
-![image](https://github.com/Dapper-Dan/AudioCloud/blob/master/app/assets/images/greenlongGrade.png?raw=true)
+![image](https://github.com/Dapper-Dan/AudioCloud/blob/master/app/assets/images/green_long.png)
 
 
 # AudioCloud Design Documents
 Welcome to the BeatCloud wiki!
 
-[AudioCloud Live]() (doesnt do anything yet but you can click it if you want)
+* [AudioCloud Live](https://myaudiocloud.herokuapp.com/)
 
 * [Database Schema](https://github.com/Dapper-Dan/AudioCloud/wiki/Database-Schema)
 
